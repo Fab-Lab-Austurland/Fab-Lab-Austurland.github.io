@@ -36,7 +36,7 @@
 
 ## Að búa til límmiða, fatalímmiða, endurskinsmerki og gluggafilmur
 
-### Kennslubækur og myndbönd
+## Kennslubækur og myndbönd
 
 !!! Example "Leiðbeiningar"
     
@@ -105,7 +105,7 @@
     * Færðu mynstrið inn á miðja blaðsíðuna.
     * Vistaðu skjalið sem **.svg og sem .pdf.**
 
-## Að búa til límmiða í mörgum litum
+### Að búa til límmiða í mörgum litum
 
 !!!Example "Að finna mynd á netinu sem hægt er að hafa í nokkrum litum"
 

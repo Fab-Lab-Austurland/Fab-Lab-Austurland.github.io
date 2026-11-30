@@ -1,7 +1,6 @@
 # Laser
 
-
-## Laserskurðarvél (geislaskeri) - rasterað eða skorið úr plexígleri, timbri og fleiru
+## Rasterað eða laserskorið úr plexígleri, timbri og fleiru
 
 !!! Example "Leiðbeiningar um gerð glasamottu, Halloween skreytinga, lyklakippu, jólaskrauts og fleira"
     
@@ -12,7 +11,7 @@
     Smellið [hér](https://www.fabmennt.com/myndbondgeisla) til að skoða kennslumyndbönd um hvernig hægt er að búa til glasamottu, lyklakippu, jólaskraut, kassa og fleira. *Höfundur: Andri Sæmundsson.*
 
 
-### Stillingar fyrir Epilog laser mini 40W
+## Stillingar fyrir Epilog laser mini 40W
 
 !!! Danger "Varúðarráðstafanir fyrir Epilog laser 40W"
     
