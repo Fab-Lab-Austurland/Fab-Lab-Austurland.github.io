@@ -16,3 +16,9 @@
 
 
 
+## Að vinna með kúlur eða skálar
+
+!!!note "Brennimerking á jólakúlur"
+
+    Hér er að finna leiðbeiningar um hvernig unnið er með kúpt yfirborð. Sjá [hér](https://support.xtool.com/article/3236).
+
