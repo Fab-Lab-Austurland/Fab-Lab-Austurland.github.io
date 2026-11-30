@@ -1,9 +1,8 @@
 # Vínylskeri
 
-
 ## Að búa til límmiða, fatalímmiða, endurskinsmerki og gluggafilmur
 
-### Kennslubækur og myndbönd
+## Kennslubækur og myndbönd
 
 !!! Example "Leiðbeiningar"
     
@@ -21,9 +20,9 @@
     
     Smelltu [hér](https://www.fabmennt.com/myndbondvinyl) til að skoða kennslumyndbönd um hvernig hægt er að búa til límmiða, fatalímmiða, endurskinsmerki og gluggafilmu í vínylskera. *Höfundar: Andri Sæmundsson og Hafey Viktoría Hallgrímsdóttir.*
 
-### Nokkur verkefni
+## Nokkur verkefni
 
-#### Að búa til mynstur (límmiðar/fatalímmiðar og fleira)
+### Að búa til mynstur (límmiðar/fatalímmiðar og fleira)
 
 !!!Info "Að finna mynd á netinu"
 
@@ -72,7 +71,7 @@
     * Færðu mynstrið inn á miðja blaðsíðuna.
     * Vistaðu skjalið sem **.svg og sem .pdf.**
 
-#### Að búa til límmiða í mörgum litum
+### Að búa til límmiða í mörgum litum
 
 !!!Example "Að finna mynd á netinu sem hægt er að hafa í nokkrum litum"
 
