@@ -1,8 +1,6 @@
-# 3D prentun
+# Þrívíddarhönnun og þrívíddarprentun
 
-### Þrívíddarhönnun og þrívíddarprentun
-
-#### Ýmis hugtök útskýrð
+## Ýmis hugtök útskýrð
 
 !!! Example "Algengar aðgerðir í þrívíddarhönnun útskýrðar"
     
@@ -10,7 +8,7 @@
 
     ![ ](img_leidbeiningar/3DModelingConcepts600x387.jpg) 
 
-#### Tinkercad
+## Tinkercad
 
 !!! Example "Leiðbeiningar um þrívíddarprentun og hönnun þrívíðra hluta"
     
@@ -24,19 +22,19 @@
     
     Á vefsíðu Fab Lab Ísland er að finna kennslumyndbönd um þrívíddarhönnun í Tinkercad. Smellið [hér](https://fablab.is/fablab-kennsluefni/hugbunadur/tinkercad/) til að skoða leiðbeiningar um hvernig hægt er að hanna þrívíða hluti í Tinkercad forritinu. *Höfundur: Vilhjálmur Magnússon.*
 
-#### SketchUp
+## SketchUp
 
 !!! Example "Kennslumyndbönd um þrívíddarhönnun í SketchUp"
     
     Á vefsíðu Fab Lab Ísland er að finna kennslumyndbönd um þrívíddarhönnun í SketchUp. Smellið [hér](https://fablab.is/fablab-kennsluefni/hugbunadur/sketchup/) til að skoða leiðbeiningar um hvernig hægt er að hanna þrívíða hluti í SketchUp forritinu. *Höfundur: Vilhjálmur Magnússon.*
 
-#### Fusion 360
+## Fusion 360
 
 !!! Example "Kennslumyndbönd um þrívíddarhönnun í Fusion 360"
     
     Á vefsíðu Fab Lab Ísland er að finna kennslumyndbönd um þrívíddarhönnun í Fusion 360. Smellið [hér](https://fablab.is/fablab-kennsluefni/hugbunadur/sketchup/) til að skoða leiðbeiningar um hvernig hægt er að hanna þrívíða hluti í Fusion 360 forritinu. *Höfundur: Vilhjálmur Magnússon.*
 
-#### Slicer for Fusion 360
+## Slicer for Fusion 360
 
 !!! Example "Kennslumyndband um notkun Slicer for Fusion 360"
     
