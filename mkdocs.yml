@@ -76,6 +76,7 @@ markdown_extensions:
   
 nav:
 - Heim: index.md 
+- Tæki og tól: bunadur.md
 - Leiðbeiningar:
     - Yfirlit: leidbeiningar_yfirlit.md
     - Inkscape: inkscape.md
@@ -88,7 +89,6 @@ nav:
 - 9. bekkur: 9bekkur.md
 - 10. bekkur: 10bekkur.md
 - Framhaldsskóli: framhaldsskoli.md
-- Tæki og tól: bunadur.md
 - Jólaverkefni: jol.md
 - Fleira: fleira.md
 - Verðskrá: verdskra.md 
