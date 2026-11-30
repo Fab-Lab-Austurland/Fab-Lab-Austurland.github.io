@@ -1,6 +1,4 @@
-#ShopBot
-
-## ShopBot
+# ShopBot
 
 ![ ](img_shopbot/Shopbot_TheMachine_800x600.jpg)
 
