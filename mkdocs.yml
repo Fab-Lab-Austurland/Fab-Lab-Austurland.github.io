@@ -73,8 +73,7 @@ markdown_extensions:
 nav:
 - Heim: index.md
 - Um smiðjuna: um_smidjuna.md
-- Verðskrá: verdskra.md
-- Leiðbeiningar: leidbeiningar.md 
+- Verðskrá: verdskra.md 
 - Leiðbeiningar:
     - Yfirlit: leidbeiningar.md
     - Inkscape: inkscape.md
