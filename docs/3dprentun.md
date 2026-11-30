@@ -39,3 +39,15 @@
 !!! Example "Kennslumyndband um notkun Slicer for Fusion 360"
     
     Á vefsíðu Fab Lab Ísland er að finna kennslumyndbönd um hvernig hægt sé að umbreyta þrívíddarskrám þannig að módel sé sneitt niður. Smellið [hér](https://fablab.is/fablab-kennsluefni/hugbunadur/sketchup/) til að skoða leiðbeiningar um hvernig hægt er að umbreyta þrívíðum hlut í sneiðar í Slicer for Fusion 360 forritinu. *Höfundur: Vilhjálmur Magnússon.*
+
+
+#### Að fjarlægja stíflur
+
+!!! info "Myndband sem sýnir hvernig hægt er að losa stíflur í Bambu Lab A1 Combo"
+  
+     Myndband sem lýsir því hvernig hægt er að losa túbur er að finna [hér](https://www.youtube.com/watch?v=e707GKu_OCs). Heiti myndbandsins er **How to Clear Broken Filament from Bambu Lab A1 Mini**.
+
+!!! info "Trix til að losa slöngur"
+  
+     Myndband sem lýsir því hvernig hægt er að losa túbur er að finna [hér](https://www.youtube.com/shorts/Z_N8zvzk0Nc). Heiti myndbandsins er **Simple Hack For Swapping Bowden Tubes Bambu Lab A1**.
+
