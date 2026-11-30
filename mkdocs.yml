@@ -20,6 +20,10 @@ theme:
     - content.code.annotation
     - content.code.copy
   
+  plugins:
+  - search
+  - section-index
+
   logo: LogoHvitt.svg
   favicon: FabLogo.png
 
@@ -75,7 +79,7 @@ nav:
 - Um smiðjuna: um_smidjuna.md
 - Verðskrá: verdskra.md 
 - Leiðbeiningar:
-    - Yfirlit: leidbeiningar.md
+    - Yfirlit: leidbeiningar_yfirlit.md
     - Inkscape: inkscape.md
     - Vínylskeri: vinylskeri.md
     - 3D prentun: 3dprentun.md
