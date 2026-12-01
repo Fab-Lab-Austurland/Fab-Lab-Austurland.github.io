@@ -4,6 +4,10 @@
 
 ## Epilog laser 40W
 
+![Laserskeri](../img/img_bunadur/W03_Laser500x667.jpg)
+
+
+
 ### Stillingar fyrir Epilog laser mini 40W
 
 !!! Danger "Varúðarráðstafanir fyrir Epilog laser 40W"
@@ -53,10 +57,16 @@
 | **Marmari**                                | 10 / 100                              | 25 / 100                              | 30 / 100                               | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
 | **Melamine**                               | 40 / 100                              | 50 / 100                              | 60 / 100                               | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
 
+## Vínylskeri 
 
-### BN-20A litaprentari og skeri
 
-#### Blekið sem notað er
+![Vínylskeri](../img/img_bunadur/W03_Vinylcutter1000x750_RolandGX24.jpg)
+
+
+
+## BN-20A litaprentari og skeri
+
+### Blekið sem notað er
 
 !!! Tip "ECO-SOL MAX 3"
 
@@ -83,4 +93,4 @@
 
     ![ ](img_shopbot/Shopbot_VcarveEdition9.JPG)
 
-    
+
