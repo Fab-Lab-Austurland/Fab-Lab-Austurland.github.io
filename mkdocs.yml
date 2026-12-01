@@ -78,7 +78,6 @@ nav:
 - Heim: index.md 
 - Tæki og tól: bunadur.md
 - Leiðbeiningar:
-    - Yfirlit: leidbeiningar_yfirlit.md
     - Inkscape: inkscape.md
     - Vínylskeri: vinylskeri.md
     - 3D prentun: 3dprentun.md
