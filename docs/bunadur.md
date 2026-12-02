@@ -4,8 +4,8 @@
 
 ## Epilog laser 40W
 
-![Laserskeri](../img/img_bunadur/W03_Laser500x667.jpg)
 
+![ ](img_bunadur/W03_Laser500x667.jpg)
 
 
 ### Stillingar fyrir Epilog laser mini 40W
@@ -59,9 +59,7 @@
 
 ## Vínylskeri 
 
-
-![Vínylskeri](../img/img_bunadur/W03_Vinylcutter1000x750_RolandGX24.jpg)
-
+![ ](img_bunadur/W03_Vinylcutter1000x750_RolandGX24.jpg)
 
 
 ## BN-20A litaprentari og skeri
