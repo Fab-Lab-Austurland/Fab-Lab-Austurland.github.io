@@ -6,7 +6,7 @@
 
 !!!Info "Millifærsla"
 
-    Efnisgjöld er hægt að millifæra á eftirfarandi reikning Verkmenntaskóla Austurlands:
+    Hægt er að millifæra á eftirfarandi reikning Verkmenntaskóla Austurlands:
 
     Reikn: **1106 - 26 - 12**
 
@@ -19,14 +19,14 @@
 
 ### Notkun á tækjum - greitt fyrir hverja klukkustund
 
+Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis það efni sem notað er.
+
 | Tæki                                   | Verð á klst|
 |----------------------------------------|------------|
 | Laserskeri                             | 500 kr.    |
 | Vínylskeri                             | 500 kr.   |
 | Útsaumsvél                             | 500 kr.   |
-| Shopbot                                | 10.000 kr. |
-
-Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis það efni sem notað er.
+| Shopbot                                | 4.000 kr. |
 
 
 ### Timbur 
