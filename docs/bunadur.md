@@ -2,15 +2,15 @@
 
 ## Upplýsingar og ítarefni um tækjabúnað smiðjunnar
 
-## Epilog laser 40W
+## Epilog Mini 24 laser - 40W
 
 
 ![ ](img_bunadur/W03_Laser500x667.jpg)
 
 
-### Stillingar fyrir Epilog laser mini 40W
+### Stillingar fyrir Epilog Mini 24 laser - 40W
 
-!!! Danger "Varúðarráðstafanir fyrir Epilog laser 40W"
+!!! Danger "Varúðarráðstafanir fyrir Epilog Mini 24 laser - 40W"
     
     **Munið að aldrei má yfirgefa laserskurðarvélina á meðan hún vinnur vegna eldhættu.**
     
@@ -27,7 +27,12 @@
     
     Það má aldrei skera PVC, nylon eða vínyl í lasernum.
 
-!!! success "Yfirlit yfir helstu stillingar í Epilog laser 40W"
+
+!!! info "Viðhald á Epilog Mini 24 laser"
+  
+     Upplýsingar um viðhald á Epilog Mini 24 laser er að finna [hér](https://support.epiloglaser.com/laser-machine/mini-helix/service-and-repair/page/2/). 
+
+!!! success "Yfirlit yfir helstu stillingar í Epilog Mini 24 laser 40W"
     
     Hér má finna samantekt á stillingum fyrir laserskurð og rasteringu í Epilog laser mini 40W. Athugið að fara vel yfir stillingar áður en verkefni er sett af stað. Lesið yfir varúðarráðstafanir áður en þið byrjið.
 
