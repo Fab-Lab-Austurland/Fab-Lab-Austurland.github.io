@@ -16,25 +16,28 @@
 
     Skráið skýringu: **Fab Lab**
 
+**Athugið að allur ágóði fer í innkaup á efni og rekstur á tækjum.**
 
 ### Notkun á tækjum - greitt fyrir hverja klukkustund
 
 Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis það efni sem notað er.
 
-| Tæki                                   | Verð á klst|
+| Tæki                                   | Verð |
 |----------------------------------------|------------|
-| Laserskeri                             | 500 kr.    |
-| Vínylskeri                             | 500 kr.   |
-| Útsaumsvél                             | 500 kr.   |
-| Shopbot                                | 4.000 kr. |
+| Epilog Mini 24 laserskeri              | 500 kr. á klst.  |
+| xTool F2 Ultra UV laserskeri     | 1000 kr. á klst. - lágmarksgjald 250 kr.  |
+| Roland BN-20A litaprentari og skeri    | 500 kr. á klst.    |
+| Roland GX-24 Vínylskeri                | 500 kr. á klst.   |
+| Útsaumsvél                             | 500 kr. á klst.   |
+| Shopbot                                | 4.000 kr. á klst. |
 
 
 ### Timbur 
 
 | Efni           | Verð     |
 |----------------|----------|
-| Krossviður 3mm | 2500 kr. |
-| Krossviður 4mm | 2500 kr. |
+| Krossviður 3mm | 3000 kr. |
+| Krossviður 4mm | 3000 kr. |
 | Krossviður 6mm | 3000 kr. |
 | Masonít        | 1500 kr. |
 | MDF 4mm        | 2500 kr. |
@@ -60,15 +63,34 @@ Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis þa�
 | Endurskinsvínyll                       | 5000 kr. |
 | Gluggafilma (sandblástursfilma)        | 3500 kr. |
 | Límmiðaefni fyrir BN-20A litaprentara  | 4000 kr. |
-| Fatalímmiðar fyrir BN-20A litaprentara | 4000 kr. |
+| Fatalímmiðar fyrir BN-20A litaprentara ásamt flutningsfilmu | 4000 kr. |
 | Bútar af veggvínyl og tauvínyl         |  500 kr. |
 
-### Notkun á tækjum
+
+### Útsaumsvél
+
+| Miðast við stærðir á ramma. Undirefni og tvinni innifalið í verði  | Verð     |
+|----------------------------------------|----------|
+| Derhúfurammi                           | 500 kr. |
+| 40mm x 60mm rammi                      | 500 kr. |
+| 100mm x 100mm rammi                     | 500 kr. |
+| 130mm x 180mm rammi                     | 1000 kr. |
+| 200mm x 300mm rammi                     | 1000 kr. |
 
 
+### Ýmsar vörur
 
-### Hitt og þetta - laserskurður og rastering
+| Efni                                   | Verð     |
+|----------------------------------------|----------|
+| Stuttermabolur                  | 2000 kr. |
+| Derhúfa              | 2000 kr. + 500 kr. fyrir útsaum |
+| Prjónahúfa                       | 2000 kr. + 500 kr. fyrir útsaum|
+| Handklæði        | 2000 kr. + 500 kr. útsaumur með minni útsaumsramma en 1000 kr. með stærri útsaumsramma |
+| Viskastykki  | 1000 kr. + 500 kr. útsaumur með minni útsaumsramma en 1000 kr. með stærri útsaumsramma |
+| Fjölnota taupoki | 1500 kr. + 500 kr. útsaumur með minni útsaumsramma en 1000 kr. með stærri útsaumsramma |
+| Íþróttapoki         |  2000 kr. |
 
+Ofan á efniskostnað bætist gjald fyrir notkun tækis. Sjá hér ofar.
 
 
 ### Þrívíddarprentun
@@ -77,5 +99,5 @@ Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis þa�
 |-------------|--------|
 | PLA - grömm | 30 kr. |
 
-
+Innifalið í efnisgjaldi er gjald fyrir notkun á þrívíddarprenturum.
 
