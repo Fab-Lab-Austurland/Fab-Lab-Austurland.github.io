@@ -18,7 +18,7 @@
 
 **Athugið að allur ágóði fer í innkaup á efni og rekstur á tækjum.**
 
-### Notkun á tækjum - greitt fyrir hverja klukkustund
+### Notkun á tækjum - gjald sem leggst ofan á efniskostnað.
 
 Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis það efni sem notað er.
 
