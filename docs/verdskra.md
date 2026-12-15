@@ -25,11 +25,11 @@ Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis þa�
 | Tæki                                   | Verð |
 |----------------------------------------|------------|
 | Epilog Mini 24 laserskeri              | 500 kr. á klst.  |
-| xTool F2 Ultra UV laserskeri     | 1000 kr. á klst. - lágmarksgjald 250 kr.  |
 | Roland BN-20A litaprentari og skeri    | 500 kr. á klst.    |
 | Roland GX-24 Vínylskeri                | 500 kr. á klst.   |
 | Útsaumsvél                             | 500 kr. á klst.   |
 | Shopbot                                | 4.000 kr. á klst. |
+| xTool F2 Ultra UV laserskeri     | 1000 kr. á klst. - lágmarksgjald 250 kr.  |
 
 
 ### Timbur 
@@ -69,7 +69,7 @@ Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis þa�
 
 ### Útsaumsvél
 
-| Miðast við stærðir á ramma. Undirefni og tvinni innifalið í verði  | Verð     |
+| Miðast við stærðir á ramma. Undirefni og tvinni innifalið í verði.  | Verð     |
 |----------------------------------------|----------|
 | Derhúfurammi                           | 500 kr. |
 | 40mm x 60mm rammi                      | 500 kr. |
@@ -83,12 +83,12 @@ Athugið að nemendur og kennarar greiða ekki fyrir tækjanotkun, einungis þa�
 | Efni                                   | Verð     |
 |----------------------------------------|----------|
 | Stuttermabolur                  | 2000 kr. |
+| Íþróttapoki         |  2000 kr. |
 | Derhúfa              | 2000 kr. + 500 kr. fyrir útsaum |
 | Prjónahúfa                       | 2000 kr. + 500 kr. fyrir útsaum|
 | Handklæði        | 2000 kr. + 500 kr. útsaumur með minni útsaumsramma en 1000 kr. með stærri útsaumsramma |
 | Viskastykki  | 1000 kr. + 500 kr. útsaumur með minni útsaumsramma en 1000 kr. með stærri útsaumsramma |
 | Fjölnota taupoki | 1500 kr. + 500 kr. útsaumur með minni útsaumsramma en 1000 kr. með stærri útsaumsramma |
-| Íþróttapoki         |  2000 kr. |
 
 Ofan á efniskostnað bætist gjald fyrir notkun tækis. Sjá hér ofar.
 
