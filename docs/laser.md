@@ -46,9 +46,9 @@
 | **Plexígler 4 mm**                         | 100 / 50                              | 100 / 40                              | 100 / 30                               | 4 mm: 12 / 100 / 500                     |                                                                                                                                                                   |   |   |
 
 
-| **Efni**          | **600 DPI Rastering** Speed Power** | **Vector skurður Speed Power Frequency** | **Athugasemdir** |
+| **Efni**          | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
 |-------------------|-------------------------------------|------------------------------------------|------------------|
-| **Plexígler 3mm** | 100/50                              | 12/100/5000                              | \|               |
+| **Plexígler 3mm** | 100/50                              | 12/100/5000                              |  |               |
 | **Plexígler 4mm** | 100/50                              | 12/100/5000                              |                  |
 
 
