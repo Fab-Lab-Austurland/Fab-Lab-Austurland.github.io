@@ -6,7 +6,7 @@
 
 | Efni                 | Rastering/skurður | Dot duration | Power | DPI | Pass | Frequency |
 |----------------------|-------------------|--------------|-------|-----|------|-----------|
-| Krossviður (úti) 3mm | Rastering         | 800          | 90    | 400 | 1    | 100       |
+| Timbur  | Rastering         | 800          | 90    | 400 | 1    | 100       |
 
 ### Skurður
 
