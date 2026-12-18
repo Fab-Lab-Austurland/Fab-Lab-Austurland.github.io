@@ -61,8 +61,7 @@
 
 | **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
 |--------------------|-----------------------------------|------------------------------------------|------------------|
-| Tvílitt skiltaefni 0.8mm | 50/30 | 20/50/5000  |   |
-|--------------------------|-------|-------------|---|
+| Tvílitt skiltaefni 0.8mm | 50/30 | 20/80/5000  |   |
 | Tvílitt skiltaefni 1.6mm | 50/30 | 20/100/5000 |   |
 
 ### Gler
@@ -75,45 +74,43 @@
 
 ### Pappír
 
-| **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
-|--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
-| **Pappír - skurðarlína**                   |                                       |                                       |                                        | Skurður: 100 / 40 / 2500                 |                                                                                                                                                                   |   |   |
-| **Pappír - brotalína**                     |                                       |                                       |                                        | Brotalína: 100 / 40 126                  |                                                                                                                                                                   |   |   |
+
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
+| **Pappír - skurðarlína**          |          | Skurður: 100 / 40 / 2500                 |                                                                                                                                                                   |   |   |
+| **Pappír - brotalína**      |                                          | Brotalína: 100 / 40 126                  |                                                                                                                                                                   |   |   |
 
 ### Málmar og vatnsbrúsar, t.d. Chilly´s
 
-| **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
-|--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
-| **Húðað stál (t.d. Chilly´s vatnsbrúsar)** |                                       |                                       | 45 / 100  45 / 80 = daufari rastering  | **Slökkva á vektor!**                    | Nota **Center engraving**. Undir **Image dithering** er **Stucky** stillingin notuð til að fá betri upplausn fyrir myndir.                                                     |   |   |
-| **Stál húðað með Enduramark**              | Mælt með 300 DPI **15**-25 / 100      |                                       |                                        | **Slökkva á vektor!**                    | Nota **Center engraving**. Undir **Image dithering** er **Stucky** stillingin notuð til að fá betri upplausn fyrir myndir.                                                     |   |   |
-| **Ál húðað með Enduramark**                |                                       |                                       | Mælt með 600 DPI 10-15 / 100           | **Slökkva á vektor!**                    | Nota **Center engraving**. Undir **Image dithering** er **Stucky** stillingin notuð til að fá betri upplausn fyrir myndir.                                                     |   |   |
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
+| **Húðað stál (t.d. Chilly´s vatnsbrúsar)** |    45 / 100                                   |                                       | 45  / 80 = daufari rastering  | **Slökkva á vektor!**                    | Nota **Center engraving**. Undir **Image dithering** er **Stucky** stillingin notuð til að fá betri upplausn fyrir myndir.                                                     |   |   |
+| **Stál eða ál húðað með Enduramark**              | 80 / 20      |                                       |                                        | **Slökkva á vektor!**                    | Nota **Center engraving**. Undir **Image dithering** er **Stucky** stillingin notuð til að fá betri upplausn fyrir myndir.                                                     |   |   |
+
 
 ### Marmari
 
-
-| **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
-|--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
 | **Marmari**                                | 10 / 100                              | 25 / 100                              | 30 / 100                               | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
 
 ### Melamin
 
-
-| **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
-|--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
 | **Melamine**                               | 40 / 100                              | 50 / 100                              | 60 / 100                               | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
 
 ### Gallaefni
 
-
-| **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
-|--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
-|**Gallaefni**                              |                                       |                                       | 30 / 100                               |                                          |                                                                                                                                                                  |   |   |
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
+|**Gallaefni**                              |                                       |                                       | 30 / 100                                |                                                                                                                                                                   |   |   |
 
 ### Leður
 
-| **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
-|--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
-| **Leður**                                  | 100 / 40                              | 100 / 35                              | 100 / 30                               | 3 mm: 50 / 90 / 500                      |                                                                                                                                                                   |   |   |
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
+| **Leður**                                  |  100 / 30                               | 3 mm: 50 / 90 / 500                      |                                                                                                                                                                   |   |   |
 
 
 
@@ -123,7 +120,7 @@
 | **Efni**                                   | **300 DPI** **Rastering** Speed Power | **400 DPI** **Rastering** Speed Power | **600 DPI** **Rastering** Speed  Power | **Vector skurður** Speed Power Frequency | **Athugasemdir**                                                                                                                                                  |   |   |
 |--------------------------------------------|:-------------------------------------:|:-------------------------------------:|:--------------------------------------:|:----------------------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|
 | **Plexígler 3 mm**                         | 100 / 50                              | 100 / 40                              | 100 / 30                               | 3 mm: 12 / 100 / 5000                    |                                                                                                                                                                   |   |   |
-| **Plexígler 4 mm**                         | 100 / 50                              | 100 / 40                              | 100 / 30                               | 4 mm: 12 / 100 / 500                     |                                                                                                                                                                   |   |   |
+| **Plexígler 4 mm**                         | 100 / 50                              | 100 / 40                              | 100 / 30                               | 4 mm: 12 / 100 / 5000                     |                                                                                                                                                                   |   |   |
 | **Krossviður 3 mm**                        | 40 / 100                              | 50 / 100                              | 60 / 100                               | 3 mm: 11 / 100 / 500                     |                                                                                                                                                                   |   |   |
 | **Krossviður 4 mm**                        | 40 / 100                              | 50 / 100                              | 60 / 100                               | 4 mm: 11 / 100 / 500                     | Minni hraði = dekkri rastering.                                                                                                                                   |   |   |
 | **Krossviður 6 mm**                        | 40 / 100                              | 50 / 100                              | 60 / 100                               | 6 mm: 11 / 100 / 500                     |                                                                                                                                                                   |   |   |
