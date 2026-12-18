@@ -72,8 +72,13 @@
 | **Gler**   | 45 / 100                               | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
 
 
-### Pappír
+### PLA
 
+| **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
+|--------------------|-----------------------------------|------------------------------------------|------------------|
+| **PLA 1mm**          |          |  35 / 100 / 520                 |                                                                                                                                                                   |   |   |
+
+### Pappír
 
 | **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
 |--------------------|-----------------------------------|------------------------------------------|------------------|
@@ -92,7 +97,7 @@
 
 | **Efni**           | **600 DPI Rastering/ Speed/ Power** | **Vector skurður Speed/ Power/ Frequency** | **Athugasemdir** |
 |--------------------|-----------------------------------|------------------------------------------|------------------|
-| **Marmari**                                | 10 / 100                              | 25 / 100                              | 30 / 100                               | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
+| **Marmari**                                | 30 / 100                                    | **Slökkva á vektor!**                    |                                                                                                                                                                   |   |   |
 
 ### Melamin
 

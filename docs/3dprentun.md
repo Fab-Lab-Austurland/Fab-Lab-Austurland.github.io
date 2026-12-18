@@ -41,7 +41,7 @@
     Á vefsíðu Fab Lab Ísland er að finna kennslumyndbönd um hvernig hægt sé að umbreyta þrívíddarskrám þannig að módel sé sneitt niður. Smellið [hér](https://fablab.is/fablab-kennsluefni/hugbunadur/sketchup/) til að skoða leiðbeiningar um hvernig hægt er að umbreyta þrívíðum hlut í sneiðar í Slicer for Fusion 360 forritinu. *Höfundur: Vilhjálmur Magnússon.*
 
 
-#### Að fjarlægja stíflur
+## Að fjarlægja stíflur
 
 !!! info "Myndband sem sýnir hvernig hægt er að losa stíflur í Bambu Lab A1 Combo"
   
