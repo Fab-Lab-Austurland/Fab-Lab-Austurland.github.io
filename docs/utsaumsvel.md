@@ -160,8 +160,14 @@ Hér er unnið með ,,Extension" í Inskscape sem kallast Inkstitch. Notuð er t
      
      ![ ](img_leidbeiningar_utsaumsvel/leidbeiningar_utsaumsvel_kveiktALinu_350x361.jpg)
 
+     * Veldu flipann sem merktur er **Stíll útlínu (stroke style)**
+     
+     * Stilltu þykktina á línunni.
+
      * Það er fínt a miða við að hafa línuna að lágmarki 1.5mm.
      
+     ![ ](../assets/images/img_utsaumsvel/Inkstitch_tThykktLinu400x176.jpg)
+
      * Það er gott að velja réttan lit úr litastikunni neðst á skjánum en litirnir (tvinninn) eru svo valdir endanlega í útsaumsvélinni. 
 
     ![ ](img_leidbeiningar_utsaumsvel/leidbeiningar_utsaumsvel_litastika_685x95.jpg)
