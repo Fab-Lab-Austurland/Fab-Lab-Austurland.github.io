@@ -166,7 +166,7 @@ Hér er unnið með ,,Extension" í Inskscape sem kallast Inkstitch. Notuð er t
 
      * Það er fínt a miða við að hafa línuna að lágmarki 1.5mm.
      
-     ![ ](../assets/images/img_utsaumsvel/Inkstitch_tThykktLinu400x176.jpg)
+    ![ ](img_leidbeiningar_utsaumsvel/Inkstitch_tThykktLinu400x176.jpg)
 
      * Það er gott að velja réttan lit úr litastikunni neðst á skjánum en litirnir (tvinninn) eru svo valdir endanlega í útsaumsvélinni. 
 
